@@ -1,19 +1,32 @@
 # -*- org-html-htmlize-output-type: css; -*-
 #+TITLE: www.liolin.ch
-#+AUTHOR: Olivier Lischer
-#+EMAIL: olivier.lischer@liolin.ch
-#+OPTIONS: title:nil
+#+AUTHOR: Olivier Burger
+#+EMAIL: liolin@liolin.ch
+#+OPTIONS: title:nil toc:nil num:nil
 #+OPTIONS: html-postamble:nil html-style:nil
 #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="main.css" />
 
 
 #+begin_src elisp
-  (let ((me ("me"
-             :name "Olivier"
-             :surname "Lischer"
-             :age (lambda (age) (> age 25))
-             :summary "Master student with focus on Functional Programming"
-             :passions ("Programming" "Rust" "Haskell" "Software Architecture" "Sport")
-             :linkedin "https://www.linkedin.com/in/olivier-lischer-6a0381157/"
-             :job "At the OST at the I3"))))
+  (let ((me (:firstname "Olivier"
+             :lastname "Burger"
+             :year 1998
+             :summary "Master Student with Focus on Type Systems and Functional Programming"
+             :passions ("Programming" "Rust" "Haskell" "Type Systems" "Sport")
+             :job "At the OST at the IFS"))))
 #+end_src
+
+
+* Get In Touch
+
+** Work and Research
+- Mail :: [[mailto:olivier.burger@ost.ch][olivier.burger@ost.ch]]
+- The Institute :: [[https://www.ost.ch/en/research-and-consulting-services/computer-science/ifs-institute-for-software][IFS@OST]]
+
+
+** Private
+- GitHub :: [[https://github.com/liolin/][liolin]]
+- LinkedIn :: [[https://www.linkedin.com/in/olivier-burger-6a0381157][Olivier Burger]]
+- Mail :: [[mailto:liolin@liolin.ch][liolin@liolin.ch]]
+- Matrix :: @liolin:matrix.org
+- Mastodon :: [[https://mastodon.world/@liolin][@liolin@mastodon.world]]
